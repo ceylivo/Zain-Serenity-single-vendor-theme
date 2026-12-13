@@ -1,0 +1,31 @@
+{
+  "name": "Zain's Serenity",
+  "short_name": "Serenity",
+  "description": "A considered hospitality and stays experience.",
+  "start_url": "./landing-page/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F1EFE6",
+  "theme_color": "#0E1510",
+  "icons": [
+    {
+      "src": "app-icons/png/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app-icons/png/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app-icons/png/pwa-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+@theme {
+  --color-serenity-forest: #17211B;
+  --color-serenity-paper: #F1EFE6;
+  --color-serenity-surface: #FBFAF5;
+  --color-serenity-volt: #D9FB62;
+  --color-serenity-coral: #E47A5F;
+  --color-serenity-moss: #A8B2A4;
+  --color-serenity-deep: #0E1510;
+  --font-display: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

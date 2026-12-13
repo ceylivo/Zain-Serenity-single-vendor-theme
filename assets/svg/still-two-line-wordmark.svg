@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Zain&#x27;s Serenity — two-line wordmark</title>
+<desc id="desc">Centered two-line serif wordmark with hospitality descriptor.</desc>
+
+<text x="500" y="116" text-anchor="middle" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="81" letter-spacing="1.8">ZAIN'S</text>
+<text x="500" y="205" text-anchor="middle" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="81" letter-spacing="1.8">SERENITY</text>
+<path d="M390 238 H610" stroke="#D9FB62" stroke-width="2.2"/>
+<text x="500" y="282" text-anchor="middle" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" letter-spacing="6.2">HOSPITALITY / STAYS</text>
+</svg>

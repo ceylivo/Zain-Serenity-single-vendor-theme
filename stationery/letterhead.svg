@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="794" height="1123" viewBox="0 0 794 1123" role="img" aria-labelledby="title desc">
+<title id="title">Zain&#x27;s Serenity A4 letterhead</title>
+<desc id="desc">A4 letterhead with editable recipient and property contact placeholders.</desc>
+
+<rect width="794" height="1123" fill="#F1EFE6"/>
+<g transform="translate(40 24) scale(.47)"><g>
+  <circle cx="274" cy="36" r="19" fill="#D9FB62"/>
+  <path d="M24 112 C48 107 67 96 87 83 C104 72 119 59 137 61 C151 62 161 73 174 76 C188 79 202 77 216 83 C238 92 266 101 292 106 C307 109 322 111 336 112 Z" fill="#17211B"/>
+  <path d="M22 128.5 C98 124.7 263 124.7 338 128.5 L338 131.5 C263 135.3 98 135.3 22 131.5 Z" fill="#17211B"/>
+  <path d="M95 147.2 C137 144.4 223 144.4 265 147.2 L254 151.2 C216 153.3 144 153.3 106 151.2 Z" fill="#17211B"/>
+</g></g>
+<text x="220" y="78" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="33" letter-spacing=".4">ZAIN'S SERENITY</text>
+<text x="222" y="111" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" letter-spacing="3.5">HOSPITALITY / STAYS</text>
+<text x="748" y="67" text-anchor="end" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" letter-spacing="1.4">PROPERTY ADDRESS</text>
+<text x="748" y="88" text-anchor="end" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" letter-spacing="1.4">CITY / COUNTRY  •  CONTACT</text>
+<path d="M48 150 H746" stroke="#D9FB62" stroke-width="2"/>
+<text x="48" y="210" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.5">DATE: ____________________</text>
+<text x="48" y="264" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">Dear ____________________,</text>
+<g fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">
+  <text x="48" y="315">Your letter content begins here. This page is designed for clear, considered correspondence.</text>
+  <text x="48" y="350">Use the available space for the message, booking details or property communication.</text>
+  <text x="48" y="385">Keep the body copy in a readable size and allow generous line spacing.</text>
+</g>
+<text x="48" y="510" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">Kind regards,</text>
+<text x="48" y="590" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="25">Zain's Serenity</text>
+<text x="48" y="616" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" letter-spacing="2">HOSPITALITY / STAYS</text>
+<path d="M48 1030 H746" stroke="#D9DED3" stroke-width="1.4"/>
+<text x="48" y="1065" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" letter-spacing="1.6">STAY  •  RELAX  •  ENJOY</text>
+<text x="746" y="1065" text-anchor="end" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" letter-spacing="1.2">ZAIN'S SERENITY</text>
+</svg>

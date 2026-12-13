@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1050" height="600" viewBox="0 0 1050 600" role="img" aria-labelledby="title desc">
+<title id="title">Zain&#x27;s Serenity business card — back</title>
+<desc id="desc">Deep-ocean business card back with landscape emblem and brand promise.</desc>
+
+<rect width="1050" height="600" fill="#0E1510"/>
+<circle cx="930" cy="85" r="148" fill="none" stroke="#2A3B31" stroke-width="2" opacity=".45"/>
+<circle cx="930" cy="85" r="112" fill="none" stroke="#2A3B31" stroke-width="1.4" opacity=".35"/>
+<g transform="translate(336 55) scale(1.05)"><g>
+  <circle cx="274" cy="36" r="19" fill="#D9FB62"/>
+  <path d="M24 112 C48 107 67 96 87 83 C104 72 119 59 137 61 C151 62 161 73 174 76 C188 79 202 77 216 83 C238 92 266 101 292 106 C307 109 322 111 336 112 Z" fill="#F1EFE6"/>
+  <path d="M22 128.5 C98 124.7 263 124.7 338 128.5 L338 131.5 C263 135.3 98 135.3 22 131.5 Z" fill="#A8B2A4"/>
+  <path d="M95 147.2 C137 144.4 223 144.4 265 147.2 L254 151.2 C216 153.3 144 153.3 106 151.2 Z" fill="#A8B2A4"/>
+</g></g>
+<text x="525" y="360" text-anchor="middle" fill="#F1EFE6" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="60" letter-spacing="2">A considered place to stay.</text>
+<path d="M420 398 H630" stroke="#D9FB62" stroke-width="2.4"/>
+<text x="525" y="456" text-anchor="middle" fill="#A8B2A4" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" letter-spacing="5.7">STAY  •  RELAX  •  ENJOY</text>
+<text x="525" y="535" text-anchor="middle" fill="#A8B2A4" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="3.6">ZAIN'S SERENITY  /  HOSPITALITY / STAYS</text>
+</svg>

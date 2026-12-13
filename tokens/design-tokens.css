@@ -1,0 +1,34 @@
+/* Zain's Serenity / STILL — SOLA visual direction */
+:root {
+  color-scheme: light;
+  --st-forest-ink: #17211B;
+  --st-warm-paper: #F1EFE6;
+  --st-soft-surface: #FBFAF5;
+  --st-paper-muted: #E8E7DC;
+  --st-volt-citron: #D9FB62;
+  --st-clay-coral: #E47A5F;
+  --st-moss-mineral: #A8B2A4;
+  --st-muted-ink: #58635A;
+  --st-deep-forest: #0E1510;
+  --st-deep-forest-2: #223129;
+  --st-line: #D9DED3;
+  --st-serif: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --st-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --st-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --st-radius-xl: 24px;
+  --st-radius-card: 18px;
+  --st-radius-pill: 999px;
+  --st-shadow: 0 24px 70px rgba(23,33,27,.10);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --st-warm-paper: #111913;
+  --st-paper-muted: #1A241C;
+  --st-forest-ink: #F0F0E7;
+  --st-muted-ink: #C0C9BC;
+  --st-soft-surface: #1B261F;
+  --st-line: rgba(240,240,231,.15);
+  --st-deep-forest: #0E1510;
+  --st-clay-coral: #F28D70;
+  --st-shadow: 0 24px 70px rgba(0,0,0,.28);
+}

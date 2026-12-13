@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="190" viewBox="0 0 360 190" role="img" aria-labelledby="title desc">
+<title id="title">STILL outline landscape emblem</title>
+<desc id="desc">Outline-only version of the coastal landscape symbol.</desc>
+
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M24 112 C48 107 67 96 87 83 C104 72 119 59 137 61 C151 62 161 73 174 76 C188 79 202 77 216 83 C238 92 266 101 292 106 C307 109 322 111 336 112 Z" stroke="#17211B" stroke-width="3.8"/>
+  <circle cx="274" cy="36" r="19" stroke="#D9FB62" stroke-width="3.2"/>
+  <path d="M22 130 C98 126.2 263 126.2 338 130" stroke="#17211B" stroke-width="3"/>
+  <path d="M100 149 C140 146.2 220 146.2 260 149" stroke="#17211B" stroke-width="2.8"/>
+</g>
+</svg>

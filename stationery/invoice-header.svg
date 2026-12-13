@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Zain&#x27;s Serenity invoice header</title>
+<desc id="desc">Reusable invoice and receipt header; invoice number and date remain editable.</desc>
+
+<rect width="1200" height="340" fill="#F1EFE6"/>
+<g transform="translate(44 75) scale(.86)"><g>
+  <circle cx="274" cy="36" r="19" fill="#D9FB62"/>
+  <path d="M24 112 C48 107 67 96 87 83 C104 72 119 59 137 61 C151 62 161 73 174 76 C188 79 202 77 216 83 C238 92 266 101 292 106 C307 109 322 111 336 112 Z" fill="#17211B"/>
+  <path d="M22 128.5 C98 124.7 263 124.7 338 128.5 L338 131.5 C263 135.3 98 135.3 22 131.5 Z" fill="#17211B"/>
+  <path d="M95 147.2 C137 144.4 223 144.4 265 147.2 L254 151.2 C216 153.3 144 153.3 106 151.2 Z" fill="#17211B"/>
+</g></g>
+<line x1="384" y1="54" x2="384" y2="286" stroke="#A8B2A4" stroke-width="2"/>
+<text x="435" y="146" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="57">ZAIN'S SERENITY</text>
+<text x="440" y="188" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" letter-spacing="5.2">HOSPITALITY / STAYS</text>
+<path d="M440 215 H610" stroke="#D9FB62" stroke-width="2.4"/>
+<text x="440" y="257" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" letter-spacing="2">INVOICE / RECEIPT HEADER</text>
+<rect x="900" y="60" width="245" height="218" rx="18" fill="#E8E7DC"/>
+<text x="928" y="112" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="2">INVOICE NO.</text>
+<text x="928" y="149" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">________________</text>
+<text x="928" y="196" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="2">ISSUE DATE</text>
+<text x="928" y="233" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">________________</text>
+</svg>

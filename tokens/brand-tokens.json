@@ -1,0 +1,78 @@
+{
+  "brand": "Zain's Serenity",
+  "identity": "STILL",
+  "descriptor": "Hospitality / Stays",
+  "tagline": "STAY \u2022 RELAX \u2022 ENJOY",
+  "visualDirection": "SOLA \u2014 editorial luxury, digital precision",
+  "palette": [
+    {
+      "name": "Forest Ink",
+      "hex": "#17211B",
+      "role": "Primary wordmark, emblem and text"
+    },
+    {
+      "name": "Warm Paper",
+      "hex": "#F1EFE6",
+      "role": "Primary light canvas"
+    },
+    {
+      "name": "Volt Citron",
+      "hex": "#D9FB62",
+      "role": "Sun symbol, primary highlight and calls to action"
+    },
+    {
+      "name": "Clay Coral",
+      "hex": "#E47A5F",
+      "role": "Restrained editorial accent and micro-highlights"
+    },
+    {
+      "name": "Moss Mineral",
+      "hex": "#A8B2A4",
+      "role": "Secondary icon strokes, dividers and supporting surfaces"
+    },
+    {
+      "name": "Deep Forest",
+      "hex": "#0E1510",
+      "role": "Dark surfaces, app icon and dark-mode background"
+    },
+    {
+      "name": "Soft Surface",
+      "hex": "#FBFAF5",
+      "role": "Elevated cards and content surfaces"
+    },
+    {
+      "name": "Muted Ink",
+      "hex": "#58635A",
+      "role": "Secondary copy and metadata"
+    },
+    {
+      "name": "Line",
+      "hex": "#D9DED3",
+      "role": "Borders and separators"
+    }
+  ],
+  "typography": {
+    "display": "ui-serif / Georgia / Iowan Old Style / Palatino Linotype / serif",
+    "supporting": "system-ui / -apple-system / Segoe UI / sans-serif",
+    "metadata": "ui-monospace / SFMono-Regular / Menlo / monospace",
+    "usage": "Editorial serif for expressive headlines and wordmark; sans-serif for product UI; mono for labels, dates and metadata."
+  },
+  "shape": {
+    "radiusLarge": "24px",
+    "radiusCard": "18px",
+    "radiusPill": "999px",
+    "layout": "Generous whitespace, asymmetrical editorial grid, restrained borders"
+  },
+  "motion": [
+    "Line Reveal: land rises, sun arrives, waterlines expand",
+    "Sunrise Glow: soft citron halo pulse",
+    "Loading Loop: restrained circular progress orbit"
+  ],
+  "logoRules": [
+    "Do not change the approved headland/mountain silhouette.",
+    "Keep the sun detached above the right side of the headland.",
+    "Keep both waterlines and their relative proportions unchanged.",
+    "Do not introduce palm trees, waves, roof shapes or additional symbols.",
+    "Use Forest Ink + Volt Citron on Warm Paper for the primary identity."
+  ]
+}

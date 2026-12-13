@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1050" height="600" viewBox="0 0 1050 600" role="img" aria-labelledby="title desc">
+<title id="title">Zain&#x27;s Serenity business card — front</title>
+<desc id="desc">Landscape brand signature business card front; contact fields are editable placeholders.</desc>
+
+<rect width="1050" height="600" rx="0" fill="#F1EFE6"/>
+<g transform="translate(42 224) scale(.9)"><g>
+  <circle cx="274" cy="36" r="19" fill="#D9FB62"/>
+  <path d="M24 112 C48 107 67 96 87 83 C104 72 119 59 137 61 C151 62 161 73 174 76 C188 79 202 77 216 83 C238 92 266 101 292 106 C307 109 322 111 336 112 Z" fill="#17211B"/>
+  <path d="M22 128.5 C98 124.7 263 124.7 338 128.5 L338 131.5 C263 135.3 98 135.3 22 131.5 Z" fill="#17211B"/>
+  <path d="M95 147.2 C137 144.4 223 144.4 265 147.2 L254 151.2 C216 153.3 144 153.3 106 151.2 Z" fill="#17211B"/>
+</g></g>
+<line x1="390" y1="118" x2="390" y2="482" stroke="#A8B2A4" stroke-width="2"/>
+<text x="444" y="282" fill="#17211B" font-family="ui-serif, Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="58" letter-spacing="-.5">ZAIN'S SERENITY</text>
+<text x="448" y="338" fill="#17211B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" letter-spacing="6">HOSPITALITY / STAYS</text>
+<path d="M448 382 H610" stroke="#D9FB62" stroke-width="3"/>
+<text x="448" y="432" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" letter-spacing="2.1">YOUR NAME / ROLE</text>
+<text x="448" y="470" fill="#58635A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" letter-spacing="1.4">YOUR CONTACT  •  YOUR WEBSITE</text>
+<text x="448" y="530" fill="#A8B2A4" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" letter-spacing="3.2">STAY  •  RELAX  •  ENJOY</text>
+</svg>
